@@ -1,0 +1,22 @@
+[Unit]
+Description=Tianji Insight Hub
+After=network.target
+
+[Service]
+Type=simple
+User=tianji-sso
+Group=tianji-sso
+ExecStart=/usr/local/tianji-sso/bin/tianji-sso
+Environment=DATA_DIR=/usr/local/tianji-sso/data
+MemoryMax=256M
+CPUQuota=50%
+LimitNOFILE=65536
+LimitNPROC=128
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/usr/local/tianji-sso/data /usr/local/tianji-sso/logs /var/api -/tmp/api
+PrivateDevices=true
+
+[Install]
+WantedBy=multi-user.target
