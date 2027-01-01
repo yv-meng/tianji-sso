@@ -1,0 +1,181 @@
+[zh-cn]
+name = "Tianji Insight Hub"
+auth = "Awa"
+descript = "Tianji Insight Hub: Tianji 的 TOS 认证网关、访问审计与 webhook 事件入口；把监控/网站/事件/状态页/问卷/用户/登录/通知事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/tianji-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[zh-hk]
+name = "Tianji Insight Hub"
+auth = "Awa"
+descript = "Tianji Insight Hub: Tianji 的 TOS 认证网关、访问审计与 webhook 事件入口；把监控/网站/事件/状态页/问卷/用户/登录/通知事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/tianji-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[en-us]
+name = "Tianji Insight Hub"
+auth = "Awa"
+descript = "Tianji Insight Hub: TOS-authenticated gateway, access audit and webhook event bridge for Tianji. Normalizes monitor, website, incident, status page, survey, user, login and notification events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/tianji-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[fr-fr]
+name = "Tianji Insight Hub"
+auth = "Awa"
+descript = "Tianji Insight Hub: TOS-authenticated gateway, access audit and webhook event bridge for Tianji. Normalizes monitor, website, incident, status page, survey, user, login and notification events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/tianji-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[de-de]
+name = "Tianji Insight Hub"
+auth = "Awa"
+descript = "Tianji Insight Hub: TOS-authenticated gateway, access audit and webhook event bridge for Tianji. Normalizes monitor, website, incident, status page, survey, user, login and notification events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/tianji-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[it-it]
+name = "Tianji Insight Hub"
+auth = "Awa"
+descript = "Tianji Insight Hub: TOS-authenticated gateway, access audit and webhook event bridge for Tianji. Normalizes monitor, website, incident, status page, survey, user, login and notification events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/tianji-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[es-es]
+name = "Tianji Insight Hub"
+auth = "Awa"
+descript = "Tianji Insight Hub: TOS-authenticated gateway, access audit and webhook event bridge for Tianji. Normalizes monitor, website, incident, status page, survey, user, login and notification events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/tianji-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[hu-hu]
+name = "Tianji Insight Hub"
+auth = "Awa"
+descript = "Tianji Insight Hub: TOS-authenticated gateway, access audit and webhook event bridge for Tianji. Normalizes monitor, website, incident, status page, survey, user, login and notification events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/tianji-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ja-jp]
+name = "Tianji Insight Hub"
+auth = "Awa"
+descript = "Tianji Insight Hub: Tianji 的 TOS 认证网关、访问审计与 webhook 事件入口；把监控/网站/事件/状态页/问卷/用户/登录/通知事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/tianji-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ko-kr]
+name = "Tianji Insight Hub"
+auth = "Awa"
+descript = "Tianji Insight Hub: Tianji 的 TOS 认证网关、访问审计与 webhook 事件入口；把监控/网站/事件/状态页/问卷/用户/登录/通知事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/tianji-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[pl-pl]
+name = "Tianji Insight Hub"
+auth = "Awa"
+descript = "Tianji Insight Hub: TOS-authenticated gateway, access audit and webhook event bridge for Tianji. Normalizes monitor, website, incident, status page, survey, user, login and notification events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/tianji-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ru-ru]
+name = "Tianji Insight Hub"
+auth = "Awa"
+descript = "Tianji Insight Hub: TOS-authenticated gateway, access audit and webhook event bridge for Tianji. Normalizes monitor, website, incident, status page, survey, user, login and notification events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/tianji-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[tr-tr]
+name = "Tianji Insight Hub"
+auth = "Awa"
+descript = "Tianji Insight Hub: TOS-authenticated gateway, access audit and webhook event bridge for Tianji. Normalizes monitor, website, incident, status page, survey, user, login and notification events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/tianji-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[pt-pt]
+name = "Tianji Insight Hub"
+auth = "Awa"
+descript = "Tianji Insight Hub: TOS-authenticated gateway, access audit and webhook event bridge for Tianji. Normalizes monitor, website, incident, status page, survey, user, login and notification events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/tianji-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[cs-cz]
+name = "Tianji Insight Hub"
+auth = "Awa"
+descript = "Tianji Insight Hub: TOS-authenticated gateway, access audit and webhook event bridge for Tianji. Normalizes monitor, website, incident, status page, survey, user, login and notification events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/tianji-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[da-dk]
+name = "Tianji Insight Hub"
+auth = "Awa"
+descript = "Tianji Insight Hub: TOS-authenticated gateway, access audit and webhook event bridge for Tianji. Normalizes monitor, website, incident, status page, survey, user, login and notification events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/tianji-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[nl-nl]
+name = "Tianji Insight Hub"
+auth = "Awa"
+descript = "Tianji Insight Hub: TOS-authenticated gateway, access audit and webhook event bridge for Tianji. Normalizes monitor, website, incident, status page, survey, user, login and notification events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/tianji-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[nb-no]
+name = "Tianji Insight Hub"
+auth = "Awa"
+descript = "Tianji Insight Hub: TOS-authenticated gateway, access audit and webhook event bridge for Tianji. Normalizes monitor, website, incident, status page, survey, user, login and notification events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/tianji-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[sv-se]
+name = "Tianji Insight Hub"
+auth = "Awa"
+descript = "Tianji Insight Hub: TOS-authenticated gateway, access audit and webhook event bridge for Tianji. Normalizes monitor, website, incident, status page, survey, user, login and notification events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/tianji-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[el-gr]
+name = "Tianji Insight Hub"
+auth = "Awa"
+descript = "Tianji Insight Hub: TOS-authenticated gateway, access audit and webhook event bridge for Tianji. Normalizes monitor, website, incident, status page, survey, user, login and notification events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/tianji-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ro-ro]
+name = "Tianji Insight Hub"
+auth = "Awa"
+descript = "Tianji Insight Hub: TOS-authenticated gateway, access audit and webhook event bridge for Tianji. Normalizes monitor, website, incident, status page, survey, user, login and notification events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/tianji-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[th-th]
+name = "Tianji Insight Hub"
+auth = "Awa"
+descript = "Tianji Insight Hub: TOS-authenticated gateway, access audit and webhook event bridge for Tianji. Normalizes monitor, website, incident, status page, survey, user, login and notification events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/tianji-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[vi-vn]
+name = "Tianji Insight Hub"
+auth = "Awa"
+descript = "Tianji Insight Hub: TOS-authenticated gateway, access audit and webhook event bridge for Tianji. Normalizes monitor, website, incident, status page, survey, user, login and notification events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/tianji-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[id-id]
+name = "Tianji Insight Hub"
+auth = "Awa"
+descript = "Tianji Insight Hub: TOS-authenticated gateway, access audit and webhook event bridge for Tianji. Normalizes monitor, website, incident, status page, survey, user, login and notification events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/tianji-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ar-sa]
+name = "Tianji Insight Hub"
+auth = "Awa"
+descript = "Tianji Insight Hub: TOS-authenticated gateway, access audit and webhook event bridge for Tianji. Normalizes monitor, website, incident, status page, survey, user, login and notification events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/tianji-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[he-il]
+name = "Tianji Insight Hub"
+auth = "Awa"
+descript = "Tianji Insight Hub: TOS-authenticated gateway, access audit and webhook event bridge for Tianji. Normalizes monitor, website, incident, status page, survey, user, login and notification events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/tianji-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
